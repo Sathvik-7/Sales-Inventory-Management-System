@@ -1,0 +1,51 @@
+CustomerID,Name,Email,Phone,City,State,Country
+1,John Doe,john.doe@example.com,555-1111,New York,NY,USA
+2,Jane Smith,jane.smith@example.com,555-2222,Los Angeles,CA,USA
+3,Bob Johnson,bob.johnson@example.com,555-3333,Chicago,IL,USA
+4,Alice Williams,alice.williams@example.com,555-4444,Houston,TX,USA
+5,Charlie Brown,charlie.brown@example.com,555-5555,Phoenix,AZ,USA
+6,Diana Prince,diana.prince@example.com,555-6666,Philadelphia,PA,USA
+7,Ethan Hunt,ethan.hunt@example.com,555-7777,San Antonio,TX,USA
+8,Fiona Glenanne,fiona.glenanne@example.com,555-8888,San Diego,CA,USA
+9,George Costanza,george.costanza@example.com,555-9999,Dallas,TX,USA
+10,Helen Troy,helen.troy@example.com,555-0000,San Jose,CA,USA
+11,Ian Malcolm,ian.malcolm@example.com,555-1212,Austin,TX,USA
+12,Julia Roberts,julia.roberts@example.com,555-1313,Jacksonville,FL,USA
+13,Kevin McCallister,kevin.mccallister@example.com,555-1414,Fort Worth,TX,USA
+14,Lisa Simpson,lisa.simpson@example.com,555-1515,Columbus,OH,USA
+15,Michael Scott,michael.scott@example.com,555-1616,Charlotte,NC,USA
+16,Nancy Drew,nancy.drew@example.com,555-1717,Indianapolis,IN,USA
+17,Oscar Martinez,oscar.martinez@example.com,555-1818,San Francisco,CA,USA
+18,Pam Beesly,pam.beesly@example.com,555-1919,Seattle,WA,USA
+19,Quentin Tarantino,quentin.tarantino@example.com,555-2020,Denver,CO,USA
+20,Rachel Green,rachel.green@example.com,555-2121,Washington,DC,USA
+21,Steve Rogers,steve.rogers@example.com,555-2222,Boston,MA,USA
+22,Tina Fey,tina.fey@example.com,555-2323,El Paso,TX,USA
+23,Ursula Andress,ursula.andress@example.com,555-2424,Detroit,MI,USA
+24,Victor Stone,victor.stone@example.com,555-2525,Memphis,TN,USA
+25,Wendy Testaburger,wendy.testaburger@example.com,555-2626,Nashville,TN,USA
+26,Xena Warrior,xena.warrior@example.com,555-2727,Portland,OR,USA
+27,Yoda Master,yoda.master@example.com,555-2828,Oklahoma City,OK,USA
+28,Zorro Mask,zorro.mask@example.com,555-2929,Las Vegas,NV,USA
+29,Ariel Mermaid,ariel.mermaid@example.com,555-3030,Louisville,KY,USA
+30,Buzz Lightyear,buzz.lightyear@example.com,555-3131,Baltimore,MD,USA
+31,Captain Kirk,captain.kirk@example.com,555-3232,Milwaukee,WI,USA
+32,Darth Vader,darth.vader@example.com,555-3333,Albuquerque,NM,USA
+33,Elmo Monster,elmo.monster@example.com,555-3434,Tucson,AZ,USA
+34,Frodo Baggins,frodo.baggins@example.com,555-3535,Fresno,CA,USA
+35,Gandalf Grey,gandalf.grey@example.com,555-3636,Sacramento,CA,USA
+36,Homer Simpson,homer.simpson@example.com,555-3737,Kansas City,MO,USA
+37,Indiana Jones,indiana.jones@example.com,555-3838,Mesa,AZ,USA
+38,James Bond,james.bond@example.com,555-3939,Atlanta,GA,USA
+39,Katniss Everdeen,katniss.everdeen@example.com,555-4040,Omaha,NE,USA
+40,Leia Organa,leia.organa@example.com,555-4141,Colorado Springs,CO,USA
+41,Marge Simpson,marge.simpson@example.com,555-4242,Raleigh,NC,USA
+42,Neo Matrix,neo.matrix@example.com,555-4343,Miami,FL,USA
+43,Peter Griffin,peter.griffin@example.com,555-4444,Virginia Beach,VA,USA
+44,Queen Amidala,queen.amidala@example.com,555-4545,Oakland,CA,USA
+45,Ron Weasley,ron.weasley@example.com,555-4646,Minneapolis,MN,USA
+46,Sherlock Holmes,sherlock.holmes@example.com,555-4747,Tulsa,OK,USA
+47,Tony Stark,tony.stark@example.com,555-4848,Wichita,KS,USA
+48,Wonder Woman,wonder.woman@example.com,555-4949,New Orleans,LA,USA
+49,Xavier Professor,xavier.professor@example.com,555-5050,Arlington,TX,USA
+50,Yogi Bear,yogi.bear@example.com,555-5151,Cleveland,OH,USA

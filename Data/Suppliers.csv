@@ -1,0 +1,51 @@
+SupplierID,SupplierName,ContactName,Email,Phone
+1,ABC Supplies,Michael Brown,abc@example.com,555-1000
+2,XYZ Traders,Sarah Lee,xyz@example.com,555-2000
+3,Global Imports,David Wilson,global@example.com,555-3000
+4,Tech Distributors,Emily Davis,tech@example.com,555-4000
+5,Office Solutions,James Wilson,office@example.com,555-5000
+6,Creative Supplies,Linda Martinez,creative@example.com,555-6000
+7,Premium Goods,Robert Anderson,premium@example.com,555-7000
+8,Quality Products,Patricia Thomas,quality@example.com,555-8000
+9,Best Value Inc,Michael Jackson,bestvalue@example.com,555-9000
+10,Top Tier Suppliers,Sarah Wilson,toptier@example.com,555-1100
+11,Pro Supplies,David Lee,pro@example.com,555-2200
+12,Elite Traders,Emily Wilson,elite@example.com,555-3300
+13,Prime Source,James Wilson,prime@example.com,555-4400
+14,Gold Standard,Linda Wilson,gold@example.com,555-5500
+15,Platinum Imports,Robert Wilson,platinum@example.com,555-6600
+16,Silver Line,Patricia Wilson,silver@example.com,555-7700
+17,Bronze Star,Michael Wilson,bronze@example.com,555-8800
+18,Iron Grip Supplies,Sarah Wilson,iron@example.com,555-9900
+19,Steel Force Traders,David Wilson,steel@example.com,555-1200
+20,Titanium Imports,Emily Wilson,titanium@example.com,555-2300
+21,Diamond Edge,James Wilson,diamond@example.com,555-3400
+22,Emerald Isle Supplies,Linda Wilson,emerald@example.com,555-4500
+23,Ruby Red Traders,Robert Wilson,ruby@example.com,555-5600
+24,Sapphire Blue Imports,Patricia Wilson,sapphire@example.com,555-6700
+25,Amethyst Gems,Michael Wilson,amethyst@example.com,555-7800
+26,Topaz Yellow,Sarah Wilson,topaz@example.com,555-8900
+27,Opal White,David Wilson,opal@example.com,555-9100
+28,Pearl Grey,Emily Wilson,pearl@example.com,555-1300
+29,Jade Green,James Wilson,jade@example.com,555-2400
+30,Coral Pink,Linda Wilson,coral@example.com,555-3500
+31,Amber Orange,Robert Wilson,amber@example.com,555-4600
+32,Turquoise Blue,Patricia Wilson,turquoise@example.com,555-5700
+33,Garnet Red,Michael Wilson,garnet@example.com,555-6800
+34,Peridot Green,Sarah Wilson,peridot@example.com,555-7900
+35,Aquamarine Blue,David Wilson,aquamarine@example.com,555-8100
+36,Zircon White,Emily Wilson,zircon@example.com,555-1400
+37,Beryl Green,James Wilson,beryl@example.com,555-2500
+38,Topaz Yellow,Linda Wilson,topaz@example.com,555-3600
+39,Opal White,Robert Wilson,opal@example.com,555-4700
+40,Pearl Grey,Patricia Wilson,pearl@example.com,555-5800
+41,Jade Green,Michael Wilson,jade@example.com,555-6900
+42,Coral Pink,Sarah Wilson,coral@example.com,555-8200
+43,Amber Orange,David Wilson,amber@example.com,555-1500
+44,Turquoise Blue,Emily Wilson,turquoise@example.com,555-2600
+45,Garnet Red,James Wilson,garnet@example.com,555-3700
+46,Peridot Green,Linda Wilson,peridot@example.com,555-4800
+47,Aquamarine Blue,Robert Wilson,aquamarine@example.com,555-5900
+48,Zircon White,Patricia Wilson,zircon@example.com,555-7100
+49,Beryl Green,Michael Wilson,beryl@example.com,555-8300
+50,Topaz Yellow,Sarah Wilson,topaz@example.com,555-1600

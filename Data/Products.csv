@@ -1,0 +1,51 @@
+ProductID,ProductName,Category,Price,SupplierID,StockQuantity
+1,Laptop,Electronics,1200,1,50
+2,Mouse,Electronics,25,1,200
+3,Desk,Furniture,300,2,40
+4,Chair,Furniture,150,2,100
+5,Monitor,Electronics,250,3,80
+6,Keyboard,Electronics,75,3,150
+7,Headphones,Electronics,120,4,120
+8,Webcam,Electronics,60,4,90
+9,Printer,Electronics,200,5,60
+10,Scanner,Electronics,150,5,40
+11,Tablet,Electronics,300,6,70
+12,Smartphone,Electronics,800,6,110
+13,Smartwatch,Electronics,250,7,130
+14,Fitness Tracker,Electronics,80,7,180
+15,Bluetooth Speaker,Electronics,90,8,160
+16,Power Bank,Electronics,40,8,220
+17,USB Drive,Electronics,15,9,300
+18,External HDD,Electronics,120,9,80
+19,SSD Drive,Electronics,90,10,140
+20,RAM Module,Electronics,60,10,190
+21,Graphics Card,Electronics,400,11,50
+22,Motherboard,Electronics,180,11,70
+23,CPU,Electronics,250,12,60
+24,Case,Electronics,80,12,110
+25,Power Supply,Electronics,70,13,90
+26,Cooling Fan,Electronics,30,13,150
+27,Router,Electronics,100,14,80
+28,Switch,Electronics,60,14,120
+29,Modem,Electronics,80,15,70
+30,Network Cable,Electronics,10,15,250
+31,Desk Lamp,Furniture,40,16,130
+32,Bookshelf,Furniture,120,16,60
+33,File Cabinet,Furniture,200,17,40
+34,Whiteboard,Furniture,80,17,90
+35,Corkboard,Furniture,30,18,150
+36,Office Chair,Furniture,180,18,70
+37,Executive Chair,Furniture,300,19,50
+38,Stool,Furniture,50,19,110
+39,Sofa,Furniture,500,20,30
+40,Coffee Table,Furniture,150,20,60
+41,End Table,Furniture,80,21,80
+42,TV Stand,Furniture,200,21,40
+43,Bed Frame,Furniture,400,22,30
+44,Mattress,Furniture,600,22,20
+45,Dresser,Furniture,250,23,50
+46,Nightstand,Furniture,100,23,70
+47,Wardrobe,Furniture,350,24,30
+48,Mirror,Furniture,120,24,60
+49,Curtains,Home Decor,50,25,150
+50,Rug,Home Decor,100,25,80
