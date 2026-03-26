@@ -1,3 +1,7 @@
+"""
+E-Commerce ETL Pipeline
+Handles data extraction, transformation, and loading into SQL Server.
+"""
 import logging
 from pathlib import Path
 from typing import Dict, Any
